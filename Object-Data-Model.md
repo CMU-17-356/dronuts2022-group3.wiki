@@ -2,14 +2,14 @@
 
 There are a number of different key objects in the Dronuts system. These are outlined below.
 
-### Customer
+## Customer
 `
 {
   "customer_id" : // int
 }
 `
 
-### Employee
+## Employee
 `
 {
   "employee_id" : // int
