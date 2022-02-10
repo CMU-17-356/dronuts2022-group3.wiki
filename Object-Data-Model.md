@@ -34,6 +34,32 @@ There are a number of different key objects in the Dronuts system. These are out
                             ]
     }
 
+## Store
+ 
+    {
+        "store_id" :       int,        // Unique integer id
+        "name" :           string,
+        "email" :          string,
+        "phone_number" :   string,
+        "address":         Location   // Reference to LOCATION object
+    } 
+
+### Example Store
+
+    {
+        "store_id" :       12,
+        "name" :           "Dronuts Store #12",
+        "email" :          "dronuts@dronuts.com",
+        "phone_number":    "412-291-8119",  
+        "address":         {
+                               "location_id":         12,
+                               "street":              "732 Filbert St",
+                               "city":                "Pittsburgh",
+                               "state":               "PA",
+                               "zipcode":             "15232",
+                            }
+    }
+
 
 
 ## Employee
