@@ -5,21 +5,35 @@ There are a number of different key objects in the Dronuts system. These are out
 ## Customer
  
     {
-        "customer_id" :    int        // Unique integer id
-        "first_name" :     string
-        "last_name" :      string
-        "email" :          string
-        "password" :       string     // Salted, hashed password.
-        "phone_number" :   string
+        "customer_id" :    int,        // Unique integer id
+        "first_name" :     string,
+        "last_name" :      string,
+        "email" :          string,
+        "phone_number" :   string,
+        "password" :       string,    // Salted, hashed password.
         "addresses":       [Location] // Reference to LOCATION objects
     } 
 
 ### Example Customer
-`
-{
-  "customer_id" : // int
-}
-`
+
+    {
+        "customer_id" :     12,
+        "first_name":       "Riccardo",
+        "last_name":        "Santoni",
+        "email":            "rsantoni@andrew.cmu.edu",
+        "phone_number":     "415-509-2866",
+        "password":         "735ed12abec12bdcb42b",
+        "addresses":        [
+                                {
+                                    "location_id":         12,
+                                    "street":              "5350 beeler street",
+                                    "city":                "Pittsburgh",
+                                    "state":               "PA",
+                                    "zipcode":             "15217",
+                                }
+                            ]
+    }
+
 
 
 ## Employee
