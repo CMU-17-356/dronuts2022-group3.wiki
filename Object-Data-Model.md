@@ -63,25 +63,25 @@ There are a number of different key objects in the Dronuts system. These are out
 
 
 ## Employee
-`
+
     {
         "employee_id" : int, // UNIQUE
         "password" : string, // Hashed password, salted
         "employee_fullName": string,
   
     }
-`
+
 ### Employee example
-`
+
     {
         "employee_id" : 1432,
         "password" : a12skdi8Ehd
         "employee_firstName" : John Smith,
     }
-`
+
 
 ## Drone
-`
+
     {
         "drone_id" : int, //UNIQUE
         "battery_life": int,
@@ -90,7 +90,7 @@ There are a number of different key objects in the Dronuts system. These are out
         "critical" : boolean //set based on battery life and drone malfunctions
   
     }
-`
+
 
 ### Drone Example
 
