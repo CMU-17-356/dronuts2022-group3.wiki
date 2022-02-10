@@ -4,6 +4,9 @@
 
 ### Customer Page
 [[images/rsantoni_customer1.png]]
+[[images/rsantoni_customer2.png]]
+[[images/rsantoni_customer3.png]]
+
 ### Employee Page
 
 ## Ananya's Prototypes
