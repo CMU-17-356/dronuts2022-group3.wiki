@@ -8,6 +8,9 @@
 [[images/rsantoni_customer3.png]]
 
 ### Employee Page
+[[images/rsantoni_employee1.png]]
+[[images/rsantoni_employee2.png]]
+[[images/rsantoni_employee3.png]]
 
 ## Ananya's Prototypes
 ### Customer Page
