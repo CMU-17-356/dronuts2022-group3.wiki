@@ -12,7 +12,7 @@
 ## Ananya's Prototypes
 ### Customer Page
 Prototype 1
-[[images/ananyabhat_customer_1-1.jpg] = 250x250]
+[[images/ananyabhat_customer_1-1.jpg]]
 [[images/ananyabhat_customer_1-2.jpg]]
 
 ### Employee Page
