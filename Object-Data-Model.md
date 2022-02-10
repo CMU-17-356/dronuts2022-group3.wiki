@@ -89,7 +89,6 @@ There are a number of different key objects in the Dronuts system. These are out
   "drone_orderId": int, //Reference to the id number of a specific order 
 }
 `
-
 ## Location
  
     {
@@ -108,4 +107,37 @@ There are a number of different key objects in the Dronuts system. These are out
         "city":                "Pittsburgh",
         "state":               "PA",
         "zipcode":             "15232",
+    }
+
+## Order
+ 
+    {
+        "order_id" :       int,        // Unique integer id
+        "customer_id" :    int,        // Reference to CUSTOMER object
+        "drone_id" :       int,        // Reference to DRONE object
+        "location_id" :    int,        // Reference to LOCATION object
+        "order_items":     [string],    // Reference to DONUT objects
+        "order_total":     float  
+    } 
+
+### Example Order
+
+    {
+        "order_id":            10,
+        "customer_id":         15,
+        "drone_id":            3,
+        "location_id":         12,
+        "order_items":        [
+                                {
+                                    "donut_id":            8,
+                                    "flavor":              "Cinnamon Sugar",
+                                    "price":               3.0,
+                                },
+                                {
+                                    "donut_id":            11,
+                                    "flavor":              "Boston Kreme",
+                                    "price":               3.5,
+                                }
+                            ],
+        "order_total": 7.15
     }
