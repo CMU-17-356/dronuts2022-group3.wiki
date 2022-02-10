@@ -109,6 +109,22 @@ There are a number of different key objects in the Dronuts system. These are out
         "zipcode":             "15232",
     }
 
+## Donut
+ 
+    {
+        "donut_id" :       int,        // Unique integer id
+        "flavor" :         string,        
+        "price" :          float
+    } 
+
+### Example Donut
+
+    {
+        "order_id" :       8,
+        "flavor" :         "Cinnamon Sugar",
+        "price" :          3.0
+    }
+
 ## Order
  
     {
