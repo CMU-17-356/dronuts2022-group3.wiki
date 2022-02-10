@@ -90,7 +90,7 @@ There are a number of different key objects in the Dronuts system. These are out
 }
 `
 ## Location
-`
+
 {
   "location_id" : int, // UNIQUE
   "street_address" : string, // Hashed password, salted
@@ -98,9 +98,9 @@ There are a number of different key objects in the Dronuts system. These are out
   "state": string,
   "zipcode": string
 }
-`
+
 ### Location example
-`
+
 {
     "location_id" : 231,
     "street_address" : "5000 Forbes Avenue"
@@ -108,4 +108,3 @@ There are a number of different key objects in the Dronuts system. These are out
     "state": "PA",
     "zipcode": "15213"
 }
-`
