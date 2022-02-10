@@ -3,8 +3,7 @@
 ## Riccardo's Prototypes
 
 ### Customer Page
-![](https://drive.google.com/file/d/1AWMcCmdfnXQhIUmdht1lo0yPKK6X69GT/view?usp=sharing)
-
+![](https://drive.google.com/file/d/1MAdoVnBCYwTs7748FmHbysXvt1fC1YqF/view?usp=sharing)
 
 ### Employee Page
 
