@@ -14,7 +14,20 @@
 
 ## Ananya's Prototypes
 ### Customer Page
-Prototype 1
+#### Prototype 1
 [[images/ananyabhat_customer_1-1.jpg]]
+[[images/ananyabhat_customer_1-2.jpg]]
+
+#### Prototype 2
+[[images/ananyabhat_customer_2.jpg]]
+
+#### Prototype 3
+[[images/ananyabhat_customer_3-1.jpg]]
+[[images/ananyabhat_customer_3-2.jpg]]
 
 ### Employee Page
+#### Prototype 1 and 2
+[[images/ananyabhat_employee_1_2.jpg]]
+
+#### Prototype 3
+[[images/ananyabhat_employee_3.jpg]]
