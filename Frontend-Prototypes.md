@@ -31,3 +31,14 @@
 
 #### Prototype 3
 [[images/ananyabhat_employee_3.jpg]]
+
+## Funmbi's Prototypes
+### Customer Prototypes
+#### Prototype 1
+[[images/ooj_customer1.jpg]]
+
+#### Prototype 2
+[[images/ooj_customer2.jpg]]
+
+#### Prototype 3
+[[images/ooj_customer3.jpg]]
