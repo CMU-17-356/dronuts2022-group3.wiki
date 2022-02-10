@@ -42,3 +42,16 @@
 
 #### Prototype 3
 [[images/ooj_customer3.jpg]]
+
+### Employee Prototypes
+#### Prototype 1
+
+[[images/ooj_employee1.jpg]]
+
+#### Prototype 2
+
+[[images/ooj_employee2.jpg]]
+
+#### Prototype 3
+
+[[images/ooj_employee3.jpg]]
