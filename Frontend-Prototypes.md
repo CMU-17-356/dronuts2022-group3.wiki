@@ -16,6 +16,5 @@
 ### Customer Page
 Prototype 1
 [[images/ananyabhat_customer_1-1.jpg]]
-[[images/ananyabhat_customer_1-2.jpg]]
 
 ### Employee Page
