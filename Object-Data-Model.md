@@ -67,7 +67,11 @@ There are a number of different key objects in the Dronuts system. These are out
     {
         "employee_id" : int, // UNIQUE
         "password" : string, // Hashed password, salted
-        "employee_firstName": string,
+        "first_name": string,
+        "last_name": string,
+        "email": string,
+        "phone_number": string,
+        "address": [Location]
   
     }
 
@@ -75,8 +79,19 @@ There are a number of different key objects in the Dronuts system. These are out
 
     {
         "employee_id" : 1432,
-        "password" : a12skdi8Ehd
-        "employee_firstName" : John Smith,
+        "password" : a12skdi8Ehd,
+        "first_name" : John,
+        "last_name":Smith,
+        "email": employee@dronuts.com,
+        "phone_number": 412-102-3456,
+        "address": {
+                               "location_id":         12,
+                               "street":              "100 Fifth Avenue",
+                               "city":                "Pittsburgh",
+                               "state":               "PA",
+                               "zipcode":             "15252",
+                            }
+
     }
 
 
