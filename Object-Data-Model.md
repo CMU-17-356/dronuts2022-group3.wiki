@@ -67,7 +67,7 @@ There are a number of different key objects in the Dronuts system. These are out
     {
         "employee_id" : int, // UNIQUE
         "password" : string, // Hashed password, salted
-        "employee_fullName": string,
+        "employee_firstName": string,
   
     }
 
