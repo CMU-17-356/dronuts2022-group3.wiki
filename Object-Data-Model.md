@@ -71,7 +71,7 @@ There are a number of different key objects in the Dronuts system. These are out
   
 }
 `
-###### Employee example
+### Employee example
 `
 {
     "employee_id" : 1432,
@@ -79,7 +79,6 @@ There are a number of different key objects in the Dronuts system. These are out
     "employee_firstName" : John Smith,
 }
 `
-
 
 ## Drone
 `
@@ -100,7 +99,7 @@ There are a number of different key objects in the Dronuts system. These are out
   "zipcode": string
 }
 `
-###### Location example
+### Location example
 `
 {
     "location_id" : 231,
