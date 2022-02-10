@@ -116,8 +116,8 @@ There are a number of different key objects in the Dronuts system. These are out
         "customer_id" :    int,        // Reference to CUSTOMER object
         "drone_id" :       int,        // Reference to DRONE object
         "location_id" :    int,        // Reference to LOCATION object
-        "order_items":     [string],    // Reference to DONUT objects
-        "order_total":     float  
+        "order_items":     [string],   // Reference to DONUT objects
+        "order_total":     float       // Sum of prices of DONUT objects and sales tax
     } 
 
 ### Example Order
@@ -139,5 +139,5 @@ There are a number of different key objects in the Dronuts system. These are out
                                     "price":               3.5,
                                 }
                             ],
-        "order_total": 7.15
+        "order_total": 6.89
     }
