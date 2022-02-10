@@ -89,22 +89,23 @@ There are a number of different key objects in the Dronuts system. These are out
   "drone_orderId": int, //Reference to the id number of a specific order 
 }
 `
+
 ## Location
+ 
+    {
+        "location_id" :       int,        // Unique integer id
+        "street_address" :    string,
+        "city" :              string,
+        "state" :             string,
+        "zipcode":            string   
+    } 
 
-{
-  "location_id" : int, // UNIQUE
-  "street_address" : string, // Hashed password, salted
-  "city": string,
-  "state": string,
-  "zipcode": string
-}
+### Example Location
 
-### Location example
-
-{
-    "location_id" : 231,
-    "street_address" : "5000 Forbes Avenue"
-    "city": "Pittsburgh",
-    "state": "PA",
-    "zipcode": "15213"
-}
+    {
+        "location_id":         12,
+        "street":              "732 Filbert St",
+        "city":                "Pittsburgh",
+        "state":               "PA",
+        "zipcode":             "15232",
+    }
