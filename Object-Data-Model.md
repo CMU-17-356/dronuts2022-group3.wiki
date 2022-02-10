@@ -64,31 +64,52 @@ There are a number of different key objects in the Dronuts system. These are out
 
 ## Employee
 `
-{
-  "employee_id" : int, // UNIQUE
-  "password" : string, // Hashed password, salted
-  "employee_fullName": string,
+    {
+        "employee_id" : int, // UNIQUE
+        "password" : string, // Hashed password, salted
+        "employee_fullName": string,
   
-}
+    }
 `
 ### Employee example
 `
-{
-    "employee_id" : 1432,
-    "password" : a12skdi8Ehd
-    "employee_firstName" : John Smith,
-}
+    {
+        "employee_id" : 1432,
+        "password" : a12skdi8Ehd
+        "employee_firstName" : John Smith,
+    }
 `
 
 ## Drone
 `
-{
-  "drone_id" : int, //UNIQUE
-  "battery_life": int,
-  "drone_location": [string] //Reference to LOCATION objects
-  "drone_orderId": int, //Reference to the id number of a specific order 
-}
+    {
+        "drone_id" : int, //UNIQUE
+        "battery_life": int,
+        "drone_location": int //Reference to LOCATION objects
+        "drone_orderId": int, //Reference to the id number of a specific order
+        "critical" : boolean //set based on battery life and drone malfunctions
+  
+    }
 `
+
+### Drone Example
+
+    {
+        "drone_id" : 3,
+        "battery_life" : 80,
+        "drone_location":  12,
+        "drone_orderId": 2,
+        "critical" : False
+    }
+
+### Drone Example 2
+    {
+        "drone_id" : 3,
+        "battery_life" : 10,
+        "drone_location":  12,
+        "drone_orderId": 2,
+        "critical" : True 
+    }
 ## Location
  
     {
