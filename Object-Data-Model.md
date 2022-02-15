@@ -169,7 +169,7 @@ There are a number of different key objects in the Dronuts system. These are out
         "drone_id" :       int,        // Reference to DRONE object
         "location_id" :    int,        // Reference to LOCATION object
         "store_id" :       int,        // Reference to STORE object
-        "order_items":     [string],   // Reference to DONUT objects
+        "order_items":     [Donut],   // Reference to DONUT objects
         "order_total":     float       // Sum of prices of DONUT objects and sales tax
     } 
 
