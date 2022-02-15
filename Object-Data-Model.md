@@ -165,10 +165,10 @@ There are a number of different key objects in the Dronuts system. These are out
  
     {
         "order_id" :       int,        // Unique integer id
-        "customer_id" :    int,        // Reference to CUSTOMER object
-        "drone_id" :       int,        // Reference to DRONE object
-        "location_id" :    int,        // Reference to LOCATION object
-        "store_id" :       int,        // Reference to STORE object
+        "customer" :       Customer,        // Reference to CUSTOMER object
+        "drone" :          Drone,        // Reference to DRONE object
+        "location_id" :    Location,        // Reference to LOCATION object
+        "store_id" :       Store,        // Reference to STORE object
         "order_items":     [Donut],   // Reference to DONUT objects
         "order_total":     float       // Sum of prices of DONUT objects and sales tax
     } 
@@ -177,10 +177,50 @@ There are a number of different key objects in the Dronuts system. These are out
 
     {
         "order_id":            10,
-        "customer_id":         15,
-        "drone_id":            3,
-        "location_id":         12,
-        "store_id" :           12,
+        "customer":         {
+                                  "customer_id" :     12,
+                                  "first_name":       "Riccardo",
+                                  "last_name":        "Santoni",
+                                  "email":            "rsantoni@andrew.cmu.edu",
+                                  "phone_number":     "415-509-2866",
+                                  "password":         "735ed12abec12bdcb42b",
+                                  "addresses":        [
+                                                        {
+                                                            "location_id":         12,
+                                                             "street":              "5350 beeler street",
+                                                             "city":                "Pittsburgh",
+                                                             "state":               "PA",
+                                                             "zipcode":             "15217",
+                                                         }
+                                                      ]
+                             },
+        "drone":             {
+                                  "drone_id" : 3,
+                                  "battery_life" : 80,
+                                  "drone_location":  12,
+                                  "drone_orderId": 2,
+                                  "critical" : False
+                            },
+        "location":         {
+                                   "location_id":         12,
+                                   "street":              "100 Fifth Avenue",
+                                   "city":                "Pittsburgh",
+                                   "state":               "PA",
+                                   "zipcode":             "15252",
+                               },
+        "store" :               {
+                                   "store_id" :       12,
+                                   "name" :           "Dronuts Store #12",
+                                   "email" :          "dronuts@dronuts.com",
+                                   "phone_number":    "412-291-8119",  
+                                   "address":         {
+                                                          "location_id":         12,
+                                                          "street":              "732 Filbert St",
+                                                          "city":                "Pittsburgh",
+                                                          "state":               "PA",
+                                                          "zipcode":             "15232",
+                                                       }
+                              },
         "order_items":        [
                                 {
                                     "donut_id":            8,
@@ -193,5 +233,5 @@ There are a number of different key objects in the Dronuts system. These are out
                                     "price":               3.5,
                                 }
                             ],
-        "order_total": 6.89
+        "order_total":      6.89
     }
