@@ -235,3 +235,29 @@ There are a number of different key objects in the Dronuts system. These are out
                             ],
         "order_total":      6.89
     }
+
+## Payment
+
+   {
+        "payment_id" :       int,          // Unique integer id
+        "order_total" :      float,        
+        "tax" :              float,       
+        "service_fee" :      float,       
+        "tip" :              float,        
+        "order_id":          int           // reference to an order object
+        "customer_id":       int           // reference to a customer object
+        "completion_status": bool         
+    } 
+
+### Example Payment 
+
+   {
+        "payment_id" :       57,
+        "order_total" :      31.50,        
+        "tax" :              2.3625,       
+        "service_fee" :      1.50,       
+        "tip" :              5.00,        
+        "order_id":          57,
+        "customer_id":       34,
+        "completion_status": false         
+    } 
